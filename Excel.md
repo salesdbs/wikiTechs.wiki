@@ -1,7 +1,7 @@
 
-**Excel**
+# Excel
 
-**Canais Youtube**
+## **Canais Youtube**
 
 [Tudo com Excel](https://www.youtube.com/channel/UCX_rHvDHqGUBw3nB8UaWyqg) <br>
 [Guia do Excel](https://www.youtube.com/channel/UCX4CzvDT2l_eV_feywEM0AA) <br>
@@ -12,7 +12,7 @@
 [Leandro Alves](https://www.youtube.com/user/GuruDoExcel/playlists) <br>
 [Karen Abecia](https://www.youtube.com/channel/UC32sdzk729lRo16PutQhZ4g) - Dashboard<br>
 
-**Cursos de Dash**
+## **Cursos de Dash**
 
 [Mini-curso de Dashboard Parte 1](https://www.youtube.com/watch?v=tnep48b_v0g&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=10) <br>
 [Mini-curso de Dashboard Parte 2](https://www.youtube.com/watch?v=33TGHx9AttY&list=PLlgm120DjoLF8XJO-RcxhSgXAvmWAqObD&index=15) <br>
@@ -30,19 +30,19 @@
 [GRÁFICO QUE MUDA DE COR AUTOMATICAMENTE PASSO A PASSO](https://www.youtube.com/watch?v=FA_D8WQ7xik&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=27) <br>
 [Aula - Dashboard com letreiro digital - com Karen Abecia e Luis Gustavo](https://www.youtube.com/watch?v=n25jy7EolrE&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&index=31) <br>
 
-**Modelos de Dash**
+## **Modelos de Dash**
 
 [Modelos 1](https://www.guiadoexcel.com.br/dashboard-de-vendas-excel/) <br>
 
 
 
-**Self-Service BI no Excel**
+## **Self-Service BI no Excel**
 
 [Venda x Meta 1](https://www.youtube.com/watch?v=MRI-8DZCNoU&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9) <br>
 [Venda x Meta 2](https://www.youtube.com/watch?v=jUCLGLJW2WQ&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=2) <br>
 [Transformação de Dados no Excel](https://www.youtube.com/watch?v=freWt9p9ilw&list=PLV-9aagMq_kqY48k0duPCFvqJfJgiSev9&index=3) <br>
 
-**Tabelas Dinâmicas**
+## **Tabelas Dinâmicas**
 
 [Curso Intermediário](https://www.youtube.com/watch?v=RTVxBAqtLe4&list=PLFrOHFfTBQXj3w60j-skl6VXZMmWN41xA) <br>
 [Por quê a Segmentação de dados nem sempre é a melhor opção](https://www.youtube.com/watch?v=-aKWqCexs0A&list=PLjKvf-dQsqNuHm5rOWFjr70l0eMibd86R&pbjreload=10) <br>
