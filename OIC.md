@@ -1,7 +1,18 @@
 # Oracle Integration Cloud
 
+Oracle Integration Cloud (OIC) é uma plataforma que se integra em aplicativos na nuvem e no local. Ele simplifica a conectividade entre os principais aplicativos corporativos de terceiros e os aplicativos *on-premises*. A plataforma oferece segurança de nível empresarial, sem necessidade de codificação manual e recursos de governança
 
-## Operações CRUD padrão (SOAP Web Services em Oracle Applications Cloud)
+**Links úteis:**
+
+* [APIs REST para integração na Oracle](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/WhatsNew.html) (em inglês).
+
+<br/>
+
+## Oracle ERP
+
+O Oracle Enterprise Resource Planning Cloud é um conjunto de aplicativos de software ERP baseado em nuvem introduzido pela Oracle Corporation em 2012. O Oracle ERP Cloud gerencia funções corporativas, incluindo contabilidade, gerenciamento financeiro, gerenciamento de projetos e compras.
+
+### Operações CRUD padrão (SOAP Web Services em Oracle Applications Cloud)
 Esta tabela lista as operações padrão de criação, leitura, atualização e exclusão (CRUD) para um serviço de objeto de negócios.
 
 Operation	|	Method Name	|	Description
@@ -17,3 +28,8 @@ process Operation	|	processServiceDataObjectName	|	Performs create, update, dele
 process change summary Operation	|	processCSServiceDataObjectName	|	Performs create, update, or delete operations on a list of business objects. Allows you to specify different operations for different objects.
 
 Clique [aqui](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Standard-CRUD-Operations.html#StandardCRUDOperations-D21D8EE2) para ler a Documentação oficial.
+
+
+**Links úteis:**
+
+* [Sobre Web Services SOAP na Oracle Applications Cloud](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/About-Oracle-Applications-Cloud-Web-Services.html#AboutOracleApplicationsCloudWebServ-CAF00B9F) (em inglês).
