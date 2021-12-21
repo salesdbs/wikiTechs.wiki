@@ -2,7 +2,7 @@
 
 A configuração a seguir o guiará por um processo de alteração do local em disco de ```/var/lib/docker``` padrão para outro diretório. Existem vários motivos pelos quais você pode querer alterar o diretório padrão do docker, dos quais o mais óbvio pode ser que ficou sem espaço em disco. O guia a seguir deve funcionar para Ubuntu e Debian Linux ou qualquer outro sistema systemd. Importante seguir este guia na ordem exata de execução.
 
-Fazer uma copia de segurança e assuma o root
+## Fazer uma copia de segurança e assuma o root
 ```bash
 cd /lib/systemd/system
 cp docker.service bkp_docker.service
