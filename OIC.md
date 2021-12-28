@@ -1,12 +1,18 @@
 # Oracle Integration Cloud
 
-Oracle Integration Cloud (OIC) é uma plataforma que se integra em aplicativos na nuvem e no local. Ele simplifica a conectividade entre os principais aplicativos corporativos de terceiros e os aplicativos *on-premises*. A plataforma oferece segurança de nível empresarial, sem necessidade de codificação manual e recursos de governança
+Oracle Integration Cloud (OIC) é uma plataforma que se integra em aplicativos na nuvem e no local. Ele simplifica a conectividade entre os principais aplicativos corporativos de terceiros e os aplicativos *on-premises*. A plataforma oferece segurança de nível empresarial, sem necessidade de codificação manual e recursos de governança.
+
+* [Estimador de custos](https://www.oracle.com/br/cloud/cost-estimator.html)
+
 
 **Links úteis:**
 
+
+* [learn OIC](https://learn.oracle.com/ols/course/application-integration-on-oracle-cloud/35644/78611/107483)
+
 * [APIs REST para integração na Oracle](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/WhatsNew.html) (em inglês).
 
-<br/>
+* [cURL Access](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/UsecURL.html)
 
 ## Oracle ERP
 
@@ -33,3 +39,28 @@ Clique [aqui](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Standard-CRU
 **Links úteis:**
 
 * [Sobre Web Services SOAP na Oracle Applications Cloud](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/About-Oracle-Applications-Cloud-Web-Services.html#AboutOracleApplicationsCloudWebServ-CAF00B9F) (em inglês).
+
+* [Create a CustomerAccount including CustomerAccountSite and CustomerAccountSiteUse](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Create-CustomerAccount-including-CustomerAccountSite-and-CustomerAccountSiteUse.html#topic_vyw_hlq_zqb) (em inglês).
+
+* [Create a CustomerAccount including CustomerAccountSite and CustomerAccountSiteUse](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Create-CustomerAccount-including-CustomerAccountSite-and-CustomerAccountSiteUse.html#topic_vyw_hlq_zqb) (em inglês).
+
+* [Publish and Subscribe to the Oracle Cloud Infrastructure Streaming Service](https://docs.oracle.com/en/cloud/paas/integration-cloud/int-get-started/publish-and-subscribe-oracle-cloud-infrastructure-streaming.html)
+
+* [Enterprise Messaging Recipes](https://docs.oracle.com/en/cloud/paas/integration-cloud/int-get-started/enterprise-messaging-recipes.html)
+
+* [Crie uma CustomerAccount incluindo CustomerAccountSite e CustomerAccountSiteUse](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Create-CustomerAccount-including-CustomerAccountSite-and-CustomerAccountSiteUse.html#topic_vyw_hlq_zqb)
+
+* [Diferença entre Oracle Fusion Middleware e Oracle Fusion Applications](https://www.fusionduniya.com/blog/fusion-financials/oracle-fusion-applications/)
+
+
+## OAuth
+
+**Links úteis:**
+
+[* [Use autenticação OAuth para APIs REST](https://docs.oracle.com/en/cloud/paas/integration-cloud/integration-cloud-auton/use-oauth-authentication-rest-apis.html)
+
+* [Segurança, autenticação e autorização](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/Authentication.html)
+
+*]() []()
+
+* []()
