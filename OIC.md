@@ -4,15 +4,14 @@ Oracle Integration Cloud (OIC) é uma plataforma que se integra em aplicativos n
 
 * [Estimador de custos](https://www.oracle.com/br/cloud/cost-estimator.html)
 
-
 **Links úteis:**
 
-
 * [learn OIC](https://learn.oracle.com/ols/course/application-integration-on-oracle-cloud/35644/78611/107483)
-
 * [APIs REST para integração na Oracle](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/WhatsNew.html) (em inglês).
-
 * [cURL Access](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/UsecURL.html)
+* [Create a SOAP Service in OIC](https://www.youtube.com/watch?v=5aeUSCKZt-I) (em inglês).
+
+<br/>
 
 ## Oracle ERP
 
