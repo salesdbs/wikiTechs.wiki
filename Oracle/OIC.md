@@ -60,3 +60,21 @@ Clique [aqui](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Standard-CRU
     * [Segurança, autenticação e autorização](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/Authentication.html)
 * []()
 * []()
+
+## Conectores
+
+### MySQL
+
+Para configurar um conector MySQL, são necessários os dados básicos acerca do banco (host, porta, usuário, senha, etc.),
+bem como configurar um **Grupo de Agentes (Agent Group)**.
+
+Abaixo segue um tutorial completo de como configurar uma conexão MySQL e um Agent Group:
+
+[![Watch the video](https://img.youtube.com/vi/EAGdPMLV4zg/maxresdefault.jpg)](https://www.youtube.com/watch?v=EAGdPMLV4zg)
+
+Se preferir, use
+a [documentação oficial da OIC](https://docs.oracle.com/en/cloud/paas/integration-cloud/integrations-user/manage-agent-group-and-premises-connectivity-agent.html)
+para configurar um Agent Group. Configurar uma conexão MySQL é tão simples quanto em qualquer outro lugar.
+
+Clique [aqui](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbjBiRGJ5cVdBbEdpd01xb3N6Z1BKejI2eWpqUXxBQ3Jtc0ttV01YRy1QanZsXzdSbWRIbmxfSk4zb19sclZWREJZZHM3MkY3a0Qyb0V6alYtSDFUdHd3Ty1xYVVCTzFwaW1XM1dhcXhYb01LcVpfdEM5S0RsZ2JPSXEyUFhPWE9zNHJoaVJaQzQzZUxsSk5MczlUVQ&q=https%3A%2F%2Fdownloads.mysql.com%2Farchives%2Fget%2Fp%2F3%2Ffile%2Fmysql-connector-java-5.1.22.zip)
+para baixar o MySQL Connector Java 5.1.22, caso não tenha visto no vídeo.
