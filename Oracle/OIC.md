@@ -6,7 +6,7 @@ Oracle Integration Cloud (OIC) é uma plataforma que se integra em aplicativos n
 
 **Links úteis:**
 
-* [learn OIC](https://learn.oracle.com/ols/course/application-integration-on-oracle-cloud/35644/78611/107483)
+* [Learn OIC](https://learn.oracle.com/ols/course/application-integration-on-oracle-cloud/35644/78611/107483)
 * [APIs REST para integração na Oracle](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/WhatsNew.html) (em inglês).
 * [cURL Access](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/UsecURL.html)
 * [Create a SOAP Service in OIC](https://www.youtube.com/watch?v=5aeUSCKZt-I) (em inglês).
@@ -56,10 +56,7 @@ Clique [aqui](https://docs.oracle.com/en/cloud/saas/sales/21d/oesws/Standard-CRU
 
 **Links úteis:**
 
-[* [Use autenticação OAuth para APIs REST](https://docs.oracle.com/en/cloud/paas/integration-cloud/integration-cloud-auton/use-oauth-authentication-rest-apis.html)
-
-* [Segurança, autenticação e autorização](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/Authentication.html)
-
-*]() []()
-
+* [Use autenticação OAuth para APIs REST](https://docs.oracle.com/en/cloud/paas/integration-cloud/integration-cloud-auton/use-oauth-authentication-rest-apis.html)
+    * [Segurança, autenticação e autorização](https://docs.oracle.com/en/cloud/paas/integration-cloud/rest-api/Authentication.html)
+* []()
 * []()
