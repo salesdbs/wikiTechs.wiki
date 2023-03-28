@@ -1,7 +1,9 @@
 
 # Inserindo valores de Nós de fontes diferentes
 
-Para trazer no valor de cada repetição de um xml que tenha o um atributo X iqual ao atributo X1 de um outro XML em um terceiro XML
+Considerando valor de dois xmls para montar um terceiro xml de saída com o seguinte cenário:
+
+- Trazer no valor de cada atributo ```"intended_use_code"```(XML2) que tenha o atributo ```"line_number"```(XML2) iqual ao ```LineNumber"```(XML1) em um terceiro xml de saida(XML de saida)
 
 Exemplo de uma Requisição
 
@@ -94,16 +96,16 @@ Exemplo de uma Requisição
 
 ```xml
 <request-wrapper>
-  <purchase_order>OC1234ABC</purchase_order>
-      <id_log_ref>Identificador a ser utilizado no log da API do lado do Oracle</id_log_ref>
-      <items>
-        <line_number>1</line_number>
-        <intended_use_code>COMPRA IND ST_C ICMS C</intended_use_code>
-      </items>
-      <items>
-        <line_number>2</line_number>
-        <intended_use_code>L2 COMPRA IND ST_C ICMS C</intended_use_code>
-      </items>
+  <id_log_ref>Identificador a ser utilizado no log da API do lado do Oracle</id_log_ref>
+  <purchase_order>OC1234ABC</purchase_order> 
+  <items>
+    <line_number>1</line_number>
+    <intended_use_code>COMPRA IND ST_C ICMS C</intended_use_code>
+  </items>
+  <items>
+    <line_number>2</line_number>
+    <intended_use_code>L2 COMPRA IND ST_C ICMS C</intended_use_code>
+  </items>
 </request-wrapper>
 ```
 
@@ -124,7 +126,7 @@ A instrunção xslt abaixo nao traz o valor para "<tns:IntendedUse/>".
 
 ## SOLUCAO
 
-Para trazer no valor de cada ```"request-wrapper/purchase_order/items/intended_use_code"``` que tenha o ```"request-wrapper/purchase_order/items/line_number"``` iqual ao ```"response-wrapper/items/lines/LineNumber"``` na tag ```"tns:IntendedUse"```
+Para trazer no valor de cada ```"request-wrapper/items/intended_use_code"``` que tenha o ```"request-wrapper/purchase_order/items/line_number"``` iqual ao ```"response-wrapper/items/lines/LineNumber"``` na tag ```"tns:IntendedUse"```
 
 - Usar variaveis:
   
